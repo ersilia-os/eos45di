@@ -43,7 +43,7 @@ Release: v3.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos45di.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos45di
 Docker Architecture: AMD64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos45di_v2.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos45di_v3.sif
 Model Size: 347.0
 Environment Size: 1224.0
 Image Size: 460.77

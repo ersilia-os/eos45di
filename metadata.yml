@@ -38,19 +38,17 @@ Source Code: https://github.com/ersilia-os/lazy-chemvis
 License: GPL-3.0-or-later
 Contributor: Marina18
 Incorporation Date: '2026-03-20'
-Last Packaging Date: '2026-11-19'
+Last Packaging Date: '2026-11-30'
 Release: v2.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos45di.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos45di
-Docker Architecture:
-  - AMD64
-  - ARM64
+Docker Architecture: AMD64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos45di_v2.sif
 Model Size: 347.0
 Environment Size: 1224.0
-Image Size: 656.3
-Computational Performance 1: 31.65
-Computational Performance 2: 21.28
-Computational Performance 3: 24.08
-Computational Performance 4: 87.93
-Computational Performance 5: 373.67
+Image Size: 460.77
+Computational Performance 1: 29.08
+Computational Performance 2: 18.16
+Computational Performance 3: 21.16
+Computational Performance 4: 48.44
+Computational Performance 5: 174.86

@@ -3,7 +3,7 @@
 Places a molecule on four precomputed two-dimensional maps of the Enamine Hit Locator Library, a diversity-selected catalogue of around 416,000 purchasable screening compounds. Only the PCA map, built on RDKit descriptors, is a true projection applied to new input. The UMAP and t-SNE landscapes were fitted on CLAMP and CheMeleon embeddings and are reproduced by XGBoost regressors over ECFP fingerprints, while a TMAP position is copied from the nearest library neighbour by Tanimoto search. Coordinates mean nothing outside this reference.
 
 This model was incorporated on 2026-03-20.
-Last packaged on 2026-11-19.
+Last packaged on 2026-11-30.
 
 ## Information
 ### Identifiers
@@ -43,19 +43,19 @@ Below are the **Output Columns** of the model:
 - **Source:** `Local`
 - **Source Type:** `Internal`
 - **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos45di](https://hub.docker.com/r/ersiliaos/eos45di)
-- **Docker Architecture:** `AMD64`, `ARM64`
+- **Docker Architecture:** `AMD64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos45di.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos45di.zip)
 - **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos45di_v2.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos45di_v2.sif)
 
 ### Resource Consumption
 - **Model Size (Mb):** `347`
 - **Environment Size (Mb):** `1224`
-- **Image Size (Mb):** `656.3`
+- **Image Size (Mb):** `460.77`
 
 **Computational Performance (seconds):**
-- 10 inputs: `31.65`
-- 100 inputs: `24.08`
-- 10000 inputs: `373.67`
+- 10 inputs: `29.08`
+- 100 inputs: `21.16`
+- 10000 inputs: `174.86`
 
 ### References
 - **Source Code**: [https://github.com/ersilia-os/lazy-chemvis](https://github.com/ersilia-os/lazy-chemvis)

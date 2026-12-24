@@ -1,0 +1,38 @@
+{
+  "eos_id": "eos45di",
+  "slug": "lazychemvis-enamine-hl",
+  "task": "Representation",
+  "subtask": "Projection",
+  "status": "pointers_only",
+  "caveat": "The maps were fitted on Enamine's Hit Locator Library, a commercial catalogue; check Enamine's terms before reuse. This model holds no structures, but eos80al stores the same 460,160 molecules.",
+  "licence_note": "LicenseRef-Proprietary-Enamine is kept from the October record. The record of eos80al gives LicenseRef-Enamine-Terms-of-Use for the same library.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "enamine-hit-locator-460k",
+      "status": "pointer",
+      "dataset_role": "reference-set",
+      "dataset": "Enamine Hit Locator Library, 460,160 compounds (Enamine_Hit_Locator_460K.csv)",
+      "n_compounds": 460160,
+      "label_type": "none",
+      "reason_code": "commercial",
+      "reason": "Commercial catalogue; Enamine offers the file on its page, and the record of eos80al stores the same library.",
+      "dataset_url": "https://enamine.net/compound-libraries/diversity-libraries/hit-locator-library-460",
+      "copied_from": "eos80al",
+      "data_license": "LicenseRef-Proprietary-Enamine",
+      "data_license_source": "https://enamine.net/compound-libraries/diversity-libraries/hit-locator-library-460",
+      "data_license_basis": "database-terms",
+      "evidence": "model/checkpoints/tmap/fps.h5 has 460,160 fingerprints; for 393 of 400 random rows the molecule in the same row of eos80al's file gives the same number of bits (checked 2026-12-24). src/default.py in ersilia-os/lazy-chemvis-paper gives 460,160.",
+      "confidence": "high",
+      "note": "The seven other rows may differ because of the RDKit version. t-SNE was fitted on CheMeleon embeddings (eos9o72) and UMAP on CLAMP embeddings (eos3l5f); the served model runs neither network."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
